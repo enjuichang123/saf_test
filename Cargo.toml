@@ -1,0 +1,18 @@
+[package]
+name = "saf_test"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+android-activity = { version = "0.6.1", features = ["native-activity"] }
+jni = "0.21.1"
+log = "0.4.29"
+android_logger = "0.15.1"
+
+[package.metadata.android]
+package = "com.example.saf"
+apk_name = "saf_test"
+assets = "assets"

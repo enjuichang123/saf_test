@@ -1,0 +1,23 @@
+<manifest package="com.example.saf"
+          xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+            android:label="saf_test"
+            android:hasCode="true">
+
+        <activity
+                android:name=".MainActivity"
+                android:exported="true"
+                android:launchMode="singleTop"
+                android:configChanges="orientation|keyboardHidden|screenSize">
+
+            <meta-data android:name="android.app.lib_name" android:value="saf_test" />
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+    </application>
+</manifest>
